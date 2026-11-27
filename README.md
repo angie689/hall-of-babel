@@ -1,4 +1,5 @@
 # hall-of-babel
-just smth to put my stuff in
+just think abt this like a storage room
+you dump your stuff that doesnt fit in your house
 
-yeah
+this is the storage room
